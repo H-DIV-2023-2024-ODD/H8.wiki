@@ -1,5 +1,4 @@
 # Group 08
-## Name = Mohit Yadav
 ## Mentor = Mr. Vijay Rayar
 
 |Si No. | Name | Division |Address             | Hobbies|Photo|
