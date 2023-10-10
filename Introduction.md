@@ -3,7 +3,7 @@
 
 |Si No. | Name | Division |Address             | Hobbies|Photo|
 |-------|------|----------|--------------------|------------|-----|
-|01     |Mohit | H        |Bharat|Sports and PC Gaming |![WhatsApp Image 2023-09-28 at 2 11 19 PM](https://github.com/H-DIV-2023-2024-ODD/Project_101/assets/145779671/6d904f5f-3105-47bd-8d83-acd5809ac18f)|
-|02     |Suhani| H        |Mahalaxmi terraces;3rd floor-301; Rajendra nagar , Kolhapur-Maharashtra.|Singing, Painting and Cooking|![WhatsApp Image 2023-09-28 at 2 12 17 PM](https://github.com/H-DIV-2023-2024-ODD/Project_101/assets/145779671/1cefaaaa-6bfa-49e1-9ff3-937a5645eaf3)|
-|03     |Shivkumar| H     |Bidara 585421| Cricket|![WhatsApp Image 2023-09-28 at 3 10 03 PM](https://github.com/H-DIV-2023-2024-ODD/Project_101/assets/145779671/36088a60-d941-406b-a514-01f91f61db1f)|
+|01     |Mohit | H        |Bharat|Sports and PC Gaming |![Mohit](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/39c8d8da-fe10-43fd-ae2d-fc3cee8024b1)|
+|02     |Suhani| H        |Mahalaxmi terraces;3rd floor-301; Rajendra nagar , Kolhapur-Maharashtra.|Singing, Painting and Cooking|![Suhani](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/425bbe8d-0b2c-4a8d-ab06-03126d579bd1)|
+|03     |Shivkumar| H     |Bidara 585421| Cricket|![Shivkumar](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/0cae82cf-0b21-4aae-82a2-195ee04568d3)|
 
