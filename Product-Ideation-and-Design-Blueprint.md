@@ -30,3 +30,13 @@
 
 ![WhatsApp Image 2023-10-10 at 20 15 03_a241b70f](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/0f68684e-b7c5-472d-9b69-cb6b5d0e010e)
 
+#2.4 Subsystems Identified
+
+1.Cup Handeling System
+2.Hygiene System
+3.Mechanism
+4.Collecting system
+
+#2.5 Establishing Means - Morphological chart
+
+
