@@ -23,12 +23,14 @@
 # 2.2 Function Tree
 
  
-![WhatsApp Image 2023-10-10 at 20 15 03_a241b70f](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/c9e1404e-022a-4138-83cb-de3ff5347e2c)
+![Screenshot 2023-10-24 223034](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/61d70e78-0647-44bd-8e23-89f4c8fbde69)
+
 
 
 # 2.3 Functional Clustering
 
-![WhatsApp Image 2023-10-10 at 20 15 03_a241b70f](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/0f68684e-b7c5-472d-9b69-cb6b5d0e010e)
+![Screenshot 2023-10-24 223034](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/1f09346f-82ba-42a8-99e6-81c9f6780bcc)
+
 
 #2.4 Subsystems Identified
 
