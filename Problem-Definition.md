@@ -79,7 +79,7 @@ Design a semi-automatic Cup crushing machine, that can crush both paper and plas
 
 # Problem Definiton 1.3
 
-The problem at hand is to design an efficient, semi-automatic cup crushing machine for a college canteen that can handle both plastic and paper cups, alleviating the workload of garbage collectors and aiding in waste management by collecting crushed residue. The machine must have a capacity to crush at least 4 cups simultaneously at a rate of no less than 40 cups every 2 minutes while being easily transportable and powered by a wired source. It should withstand canteen cleaning processes with water-resistant features, though platform cleaning can be done manually. The machine should weigh under 10 kgs, have dimensions within 3 cubic ft, and be constructed using non-toxic materials, all while adhering to a manufacturing cost not exceeding 4000 Rupees. This design aligns with the client's objectives of reducing labor, managing waste effectively, offering semi-automatic operation, and ensuring water resistance. The primary functions encompass cup crushing, residue collection, semi-automatic operation, water resistance, and manual platform cleaning.
+Create a semi-automatic cup crushing machine with a powerful motor, automatic cup feeding, user-friendly operation, water-resistant build, lightweight design (under 10 kgs), and a budget not exceeding 4000 Rupees. Allow for easy manual cleaning.
 
 
 
