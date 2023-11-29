@@ -46,10 +46,12 @@
 #2.6 Concept Generation
 
 ## Concept 1
+![IMG20231129230707](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/8d9ddb45-6ff1-4be1-9fbc-513d1f89c7e2)
 
 
 ## Concept 2
 
+![IMG20231129232125](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/1342a1bc-5d29-4ba9-8dda-e94880ced23a)
 
 
 ## Concept 3
@@ -61,3 +63,5 @@
 
 
 ## Concept 5
+![IMG20231129232305](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/c84031ea-9e14-4cda-902d-278b910555fb)
+
