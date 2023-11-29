@@ -34,11 +34,30 @@
 
 #2.4 Subsystems Identified
 
-1.Cup Handeling System
-2.Hygiene System
-3.Mechanism
-4.Collecting system
+* 1.Cup Handeling System
+* 2.Hygiene System
+* 3.Mechanism
+* 4.Collecting system
 
 #2.5 Establishing Means - Morphological chart
 
+![Screenshot 2023-11-29 224811](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/d8e57ad5-9f15-4485-a186-7b5ba44470eb)
 
+#2.6 Concept Generation
+
+## Concept 1
+
+
+## Concept 2
+
+
+
+## Concept 3
+![WhatsApp Image 2023-10-22 at 14 51 12_c3f5ed53](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/1183c6c7-c4a9-4f5c-b6a5-1953989851b6)
+
+
+## Concept 4
+![WhatsApp Image 2023-10-22 at 14 52 58_cbc520f6](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/2da960d0-0bc8-4c0d-9127-d33d3cc667bb)
+
+
+## Concept 5
