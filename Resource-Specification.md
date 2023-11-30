@@ -1,7 +1,7 @@
 # Resources
 
-|S.No|Name of Part|Specifications|Quantity|Volume|Density|Weight|
-|  ---  |     ----       |      ----        |      ----  |   ---   | ---- | ---- |
+|S.No|Name of Part|Specifications|Quantity|Materials|Volume|Density|Weight|
+|  ---  |     ----       |      ----        | ---|     ----  |   ---   | ---- | ---- |
 |01  |Base Plate|200 X 300 X 5 mm|01 |
 |02| Bottom Leg|10 x 10 x 20 |08 |
 |03|Upper Leg|20 x 20 x 200 |04|
