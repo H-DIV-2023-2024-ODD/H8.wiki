@@ -16,3 +16,7 @@
 
 ## Back View
 ![Back view](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/c64183ff-38bb-460f-b9a2-09db7d7445e5)
+
+# Circuit Implementation
+
+![Circuit](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/7c421bec-6f0a-4d37-82af-69d551a00bf3)
