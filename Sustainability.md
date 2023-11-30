@@ -12,7 +12,7 @@ Denisty of Plastic=0.9g/cm^3,
 ### Height of the base plate(h)=5
 ### Weight of the base plate
 ### Volume=l×b×h
-###=0.0003m^3
+### =0.0003m^3
 ### Weight=Volume*Density of steel
 ### =0.0003*7.85
 ### =0.023kg
@@ -31,7 +31,7 @@ Denisty of Plastic=0.9g/cm^3,
 ### Breadth of the upper plate(b)=10
 ### Height of the upper leg(h)=20
 ### Weight of the upper leg
-### Volume=l*B*H
+### Volume=l×B×H
 ### 10×10×20
 ### =0.00008
 
@@ -52,14 +52,14 @@ Denisty of Plastic=0.9g/cm^3,
 ### Volume=l×b×h
 ### =0.0002
 ### Weight =Volume*density of steel
-###  0.0002×785
+### = 0.0002×785
 ### =1.57×10^-3 kg
 
 ### [6]Radius of the barrel=100mm
 ### Height of the barrel=160mm
 ### Weight of the barrel
 ### π×r^2×h=3.14×100×100×160
-### 0.005024
+### = 0.005024
 ### Weight=Volume×density of alluminium
 ### =0.005024×2.7
 ### =0.01356mkg
@@ -69,7 +69,7 @@ Denisty of Plastic=0.9g/cm^3,
 ### height of motor plate=5mm
 ### Weight of motor plate
 ### v=l×b×h
-### 0.0002m^3
+### =0.0002m^3
 ### Weight =Volume ×Density of steel
 ### =0.0002×7.85
 ### =1.57×10^-3 kg
@@ -108,11 +108,11 @@ Denisty of Plastic=0.9g/cm^3,
 ### =0.061544×0.9
 ### =0.0635 kg
 
-## Assume the scrap weight is =50g
+## Assume the scrap weight is =50g.
 
 ## Total Weight=Weight of bse palte+ Weight of bottom leg+ Weight of upper leg+ Weight of middle plate+ Weight of upper side plate+ Weight of barrel+ Weight of motor plate+ Weight of middle bar+ Weight of outlet plate+ Weight of wheel inner+ Weight of wheel inner+Weight of wheel outer.0.023+0.0
 
-## 0.023+0.0000018+0.000072+0.00157+0.001570+0.01356+0.00157+0.000227+0.000985+0.05538+0.0635=0.1614 kg
+## 0.023+0.0000018+0.000072+0.00157+0.001570+0.01356+0.00157+0.000227+0.000985+0.05538+0.0635=0.1614 kg.
 
 * Total force on the machine=
 Force=Coeffcient of friction × mass × gravity
@@ -130,3 +130,9 @@ Force=Coeffcient of friction × mass × gravity
 =0.06975 kg/cm
 
 ### Power Calculations
+|Component|Quantity|Current|Total Current|
+|----|----|----|----|
+|Arudino Mega 2560|1|400ma|400×1.2=0.4A|
+|300Rpm DC motor|1|300ma|300×1.2=0.36A |
+
+* POWER=9.12 W.
