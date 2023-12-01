@@ -18,9 +18,9 @@
 * ### =0.0003*7.85
 * ### =0.023kg
 
-### [2]Length of the bottom leg (l)=10
-* ### Breadth of the bottom leg(h)=10
-* ### Height of the bottom leg(h)=20
+### [2]Length of the bottom leg (l)=10mm
+* ### Breadth of the bottom leg(h)=10mm
+* ### Height of the bottom leg(h)=20mm
 * ### Weight of bottom leg
 * ### volume=l×b×h
 * ### =0.000002m^3
@@ -28,17 +28,17 @@
 * ### =0.000002*0.9
 * ### =1.8×10^-6 kg
 
-### [3]Length of the middle plate(l)=10
-* ### Breadth of the upper plate(b)=10
-* ### Height of the upper leg(h)=20
+### [3]Length of the middle plate(l)=10mm
+* ### Breadth of the upper plate(b)=10mm
+* ### Height of the upper leg(h)=20mm
 * ### Weight of the upper leg
 * ### Volume=l×B×H
 * ### 10×10×20
 * ### =0.00008
 
-### [4]Length of the middle plate(l)=200
-* ### Breadth of the middle plate(b)=200
-* ### Height of the middle plate(h)=5
+### [4]Length of the middle plate(l)=200mm
+* ### Breadth of the middle plate(b)=200mm
+* ### Height of the middle plate(h)=5mm
 * ### Weight of middle plate
 * ### Volume=l×b×h
 * ### =0.0002
@@ -46,9 +46,9 @@
 * ### =0.0002×7.85
 * ### =1.57×10^-3 kg
 
-### [5]Length of the upper side plate(l)=200
-* ### Breadth of the upper side plate(b)=200
-* ### Height of the upper side plate(h)=5
+### [5]Length of the upper side plate(l)=200mm
+* ### Breadth of the upper side plate(b)=200mm
+* ### Height of the upper side plate(h)=5mm
 * ### Weight of the upper side plate
 * ### Volume=l×b×h
 * ### =0.0002
