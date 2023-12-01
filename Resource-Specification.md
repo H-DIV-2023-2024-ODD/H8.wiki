@@ -1,6 +1,6 @@
 # Resources
 
-|S.No|Name of Part|Specifications|Quantity|Materials|Volume|Density|Weight|Unit emboided energy MJ/m^3|Unit emboided energy MJ/KJ|Total emboided energy|
+|S.No|Name of Part|Specifications|Quantity|Materials|Volume|Density|Weight|Unit embodied energy MJ/m^3|Unit embodied energy MJ/KJ|Total embodied energy|
 |  ---  |     ----       |      ----        | ---|     ----  |   ---   | ---- | ---- |----|----|----|
 |01  |Base Plate|200 X 300 X 5 mm|01 |Acrylic Sheet|0.003|7.85|0.023| -  |117|2.691|
 |02| Bottom Leg|10 x 10 x 20 |08 |Acrylic Sheet|0.000002|0.9|1.5*10^-6|   -|117|1.755x10^-4|
