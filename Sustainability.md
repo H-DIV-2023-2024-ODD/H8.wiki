@@ -8,9 +8,9 @@
 * Denisty of Alluminium=2.7g/cm^3,
 * Denisty of Plastic=0.9g/cm^3,
 
-### [1]Length of the base plate(l)=2
-* ### Breadth of the base plate(b)=300
-* ### Height of the base plate(h)=5
+### [1]Length of the base plate(l)=200mm
+* ### Breadth of the base plate(b)=300mm
+* ### Height of the base plate(h)=5mm
 * ### Weight of the base plate
 * ### Volume=l×b×h
 * ### =0.0003m^3
