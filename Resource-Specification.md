@@ -2,7 +2,7 @@
 
 |S.No|Name of Part|Specifications|Quantity|Materials|Volume|Density|Weight|Unit embodied energy MJ/m^3|Unit embodied energy MJ/KJ|Total embodied energy|
 |  ---  |     ----       |      ----        | ---|     ----  |   ---   | ---- | ---- |----|----|----|
-|01  |Base Plate|200 X 300 X 5 mm|01 |Acrylic Sheet|0.003|7.85|0.023| -  |117|2.691|
+|01  |Base Plate|200 X 300 X 5 mm|01 |Acrylic Sheet|0.0003|1.185|0.000354| -  |117|2.691|
 |02| Bottom Leg|10 x 10 x 20 |08 |Acrylic Sheet|0.000002|0.9|1.5*10^-6|   -|117|1.755x10^-4|
 |03|Upper Leg|1/2 inch 200 |04|teflon rod|0.00008|0.9|1.2*10^-5|   -|8.9|1.068x10^-4|
 |04|Middle Plate|200 x 200 x 5 |01|Acrylic Sheet|0.0002|7.85|1.57*10^-3|  -|117|1.836x10^-4|
