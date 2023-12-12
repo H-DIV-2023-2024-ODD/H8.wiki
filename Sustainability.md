@@ -64,11 +64,15 @@
 * ### Total Weight=Weight of base plate + Weight of under plate + Weight of upper lid + Weight of side plate + Weight of motor plate + Weight of barrel + Weight of upper legs
 * ### 250+112.5+37.5+265.5+265.5+926.3+174.96=2.03 kg
 
-* ### Total force on the machine=
+* ### total force on the machine=
 * ### Force =coefficiecient of friction x mass x gravity
 * ### =0.2 x 2.03 x 9.8=3.9788kg
 * ### 3.9788 x 9.8
 * ### Force=38.99N
+
+* ### Torque of the motor is
+* ### Torque=Force x Displacement x Factor of safety
+* ### 38.99x0.015x1.5=0.877275 kg/cm
 
 ### Power Calculations
 |Component|Quantity|Current|Total Current|
