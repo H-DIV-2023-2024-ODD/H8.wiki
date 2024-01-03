@@ -6,4 +6,4 @@
 |01     |Mohit Yadav| H        |Bharat|Sports and PC Gaming |![Mohit](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/39c8d8da-fe10-43fd-ae2d-fc3cee8024b1)|
 |02     |Suhani Alatkar |H        |Mahalaxmi terraces;3rd floor-301; Rajendra nagar , Kolhapur-Maharashtra.|Singing, Painting and Cooking|![Suhani](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/425bbe8d-0b2c-4a8d-ab06-03126d579bd1)|
 |03     |Shivkumar Methre| H     |Bidara 585421| Cricket|![Shivkumar](https://github.com/H-DIV-2023-2024-ODD/H8/assets/145779671/0cae82cf-0b21-4aae-82a2-195ee04568d3)|
-|04| Arpita Suppanavar| H| 
+|04| Arpita Suppanavar| H|Home no 401 Raghunath peth|Reading and Drawing| 
