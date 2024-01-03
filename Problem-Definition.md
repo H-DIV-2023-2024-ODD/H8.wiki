@@ -56,7 +56,7 @@ Design a Wired cup crushing machine that can collect the residue and is easy to 
 |01|Machine should be under 3 kgs|
 |02|Dimensions of the machine should be under 2*2*2 cubic ft|
 |03|At least 2 cups at once should be crushed|
-|04|Machine should crush 40 cups per minute.
+|04|Machine should crush 10 cups per minute.
 |05|Machine should work for 2 hours continuously|
 |06|It must be made from non-toxic materials|
 |07|Cost should be under 3500 rupees|
