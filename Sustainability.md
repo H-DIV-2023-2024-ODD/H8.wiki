@@ -72,7 +72,7 @@
 
 * ### Torque of the motor is
 * ### Torque=Force x Displacement x Factor of safety
-* ### 38.99x0.015x1.5=0.877275 kg/cm
+* ### 38.99x0.15x1.0=5.85 kg/cm
 
 ### Power Calculations
 |Component|Quantity|Current|Total Current|
