@@ -70,15 +70,15 @@
 * ### 3.9788 x 9.8
 * ### Force=38.99N
 
-* ### Torque of the motor is
+* ### Torque of the motor is 
 * ### Torque=Force x Displacement x Factor of safety
-* ### 38.99x0.15x1.0=5.85 kg/cm
+* ### 38.99x0.03x1.5=1.75 kg cm
 
 ### Power Calculations
 |Component|Quantity|Current|Total Current|
 |----|----|----|----|
 |Arudino Mega 2560|1|400ma|400×1.2=0.4A|
-|300Rpm DC motor|1|300ma|300×1.2=0.36A |
+|60 RPM DC motor|1|300ma|300×1.2=0.36A |
 |Ir sensor|2|40ma|40x2=0.080A|
 
 
